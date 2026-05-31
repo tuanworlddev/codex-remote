@@ -1,0 +1,9 @@
+.env
+.env.example
+data/
+logs/
+spec.md
+SPEC_*.md
+TEST_REPORT.md
+test/
+*.tgz

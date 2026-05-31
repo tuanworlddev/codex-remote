@@ -1,0 +1,23 @@
+{
+  "name": "codexremote",
+  "version": "0.1.0",
+  "description": "Telegram remote controller for Codex CLI on macOS",
+  "main": "src/index.js",
+  "bin": {
+    "codexremote": "./bin/codexremote.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node test/lint.js",
+    "lint": "node test/lint.js",
+    "test": "node test/smoke.js && npm run lint"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "inquirer": "^8.2.6",
+    "node-telegram-bot-api": "^0.67.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
